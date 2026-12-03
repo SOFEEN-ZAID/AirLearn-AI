@@ -1,0 +1,71 @@
+
+# Python virtual environments
+venv/
+.venv/
+env/
+myenv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Private database
+database/
+*.db
+*.sqlite
+*.sqlite3
+
+# User-generated files
+saved_notes/
+saved_reports/
+saved_drawings/
+screenshots/
+captures/
+
+# Node.js
+node_modules/
+frontend/node_modules/
+
+# Production build
+dist/
+frontend/dist/
+build/
+
+# Logs
+*.log
+logs/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+
+# Large model files
+*.h5
+*.keras
+*.pt
+*.pth
+*.onnx
+
+# Coverage
+coverage/
+.coverage
+
+# Public demo configuration
+!frontend/.env.production
